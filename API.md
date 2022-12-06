@@ -1,3 +1,3 @@
-# APIAUthController
+# APIAuthController
 
 # Views

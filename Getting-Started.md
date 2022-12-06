@@ -25,8 +25,36 @@ APP_SLUG = [Directory name]
 Then <br>
 > APP_SLUG = MyCoolApp
 
----
-
-If you want to know the status and get updates you can follow me on [Instagram @imraadhe](https://instagram.com/imraadhe)
+## Directory Structure
+.
+├── ...
+├── assets   
+│   ├── audio                 
+│   ├── css   
+│   ├── fonts         
+│   ├── img
+│   ├── jquery
+│   ├── js   
+│   ├── video
+│   └──      
+├── controllers
+│   ├── api      
+├── models       
+├── views   
+│   ├── api
+│   ├── auth
+│   ├── errors
+│   ├── partials 
+├── .htaccess 
+├── config.php 
+├── db.php   
+├── functions.php
+├── headers.php
+├── index.php
+├── robots.txt
+├── router.php
+├── routes.json
+├── sitemap.xml
+└── ...
 
 

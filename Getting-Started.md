@@ -26,6 +26,7 @@ Then <br>
 > APP_SLUG = MyCoolApp
 
 ## Directory Structure
+```
 .
 ├── ...
 ├── assets   
@@ -56,5 +57,6 @@ Then <br>
 ├── routes.json
 ├── sitemap.xml
 └── ...
+```
 
 

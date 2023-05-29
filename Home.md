@@ -1,9 +1,9 @@
 Welcome to GraphenePHP Documentation Wiki
 # Table of contents
-1. [Getting Started](getting-started)
-   - Installation
-   - Configuration
-   - Directory Structure
+1. [Getting Started](Getting-Started)
+   - [Installation](Getting-Started#Installation)
+   - [Configuration](Getting-Started#Configuration)
+   - [Directory Structure](Getting-Started#Directory-Structure)
 
 2. [Setup](setup)
    - Database
@@ -12,7 +12,7 @@ Welcome to GraphenePHP Documentation Wiki
    - Models
    - Views
 
-3. Database Functions
+3. [Database Functions](database)
    - DB::connect()
    - DB::insert()
    - DB::update()

@@ -1,4 +1,3 @@
-# GraphenePHP Global Functions (functions.php)
 ## home()
 ### Syntax
 ```php

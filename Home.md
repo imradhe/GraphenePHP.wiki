@@ -12,12 +12,23 @@ Welcome to GraphenePHP Documentation Wiki
    - Models
    - Views
 
-3. [Authentication](authentication)
+3. Database Functions
+   - DB::connect()
+   - DB::insert()
+   - DB::update()
+   - DB::select()
+   - DB::delete()
+   - DB::query()
+   - Other functions
+ 
+
+
+4. [Authentication](authentication)
    - AuthController
    - Schema
 
-4. [Functions](functions)
+5. [Functions](functions)
 
-5. [Form Handling](form-handling) 
+6. [Form Handling](form-handling) 
    - CRUD with controllers
    - Form Validations

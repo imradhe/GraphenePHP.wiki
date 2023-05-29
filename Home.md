@@ -5,23 +5,11 @@ Welcome to GraphenePHP Documentation Wiki
    - [Configuration](Getting-Started#Configuration)
    - [Directory Structure](Getting-Started#Directory-Structure)
 
-2. [Database Functions](database)
-   - DB::connect()
-   - DB::insert()
-   - DB::update()
-   - DB::select()
-   - DB::delete()
-   - DB::query()
-   - Other functions
- 
-
-
-3. [Authentication](authentication)
-   - AuthController
-   - Schema
-
-4. [Functions](functions)
-
-5. [Form Handling](form-handling) 
-   - CRUD with controllers
-   - Form Validations
+2. [Database Functions](Database)
+   - [DB::connect()](Database#dbconnect)
+   - [DB::insert()](Database#dbinsert)
+   - [DB::update()](Database#dbupdate)
+   - [DB::select()](Database#dbselect)
+   - [DB::delete()](Database#dbdelete)
+   - [DB::query()](Database#dbquery)
+   - [Other functions](Database#other-functions)

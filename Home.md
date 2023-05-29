@@ -5,14 +5,7 @@ Welcome to GraphenePHP Documentation Wiki
    - [Configuration](Getting-Started#Configuration)
    - [Directory Structure](Getting-Started#Directory-Structure)
 
-2. [Setup](setup)
-   - Database
-   - Routing
-   - Controllers
-   - Models
-   - Views
-
-3. [Database Functions](database)
+2. [Database Functions](database)
    - DB::connect()
    - DB::insert()
    - DB::update()
@@ -23,12 +16,12 @@ Welcome to GraphenePHP Documentation Wiki
  
 
 
-4. [Authentication](authentication)
+3. [Authentication](authentication)
    - AuthController
    - Schema
 
-5. [Functions](functions)
+4. [Functions](functions)
 
-6. [Form Handling](form-handling) 
+5. [Form Handling](form-handling) 
    - CRUD with controllers
    - Form Validations
